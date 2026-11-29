@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVEREX | The World of Cricket</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+header {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    border-bottom: 1px solid #292929;
+    background: #080808;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    color: #d6b56d;
+}
+
+.logo span {
+    color: white;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: #d6b56d;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+    linear-gradient(90deg, #080808 15%, rgba(8,8,8,.85) 55%, rgba(8,8,8,.3)),
+    radial-gradient(circle at 80% 50%, #725321, #17120a 35%, #080808 70%);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #d6b56d;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    line-height: 1;
+    letter-spacing: 3px;
+}
+
+.hero h1 span {
+    color: #d6b56d;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 25px 0;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6b56d;
+    color: #080808;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.section-subtitle {
+    color: #999;
+    margin-bottom: 35px;
+}
+
+.gold {
+    color: #d6b56d;
+}
+
+.score-section {
+    background: #111;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #171717;
+    border: 1px solid #333;
+    padding: 28px;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: #d6b56d;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #d6b56d;
+    margin-bottom: 18px;
+}
+
+.teams {
+    display: flex;
+    justify-content: space-between;
+    margin: 22px 0;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.card p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.news-card {
+    min-height: 190px;
+}
+
+.news-card .number {
+    font-size: 35px;
+    color: #d6b56d;
+    margin-bottom: 15px;
+}
+
+.about {
+    background: #111;
+    text-align: center;
+}
+
+.about p {
+    color: #aaa;
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 35px 8%;
+    text-align: center;
+    border-top: 1px solid #333;
+    color: #888;
+}
+
+footer .logo {
+    margin-bottom: 15px;
+}
+
+@media(max-width: 650px) {
+    header {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 7%;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">OVER<span>EX</span></div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#matches">MATCHES</a>
+        <a href="#news">NEWS</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="tag">THE SPIRIT OF CRICKET</div>
+
+        <h1>BEYOND<br>
+        THE <span>BOUNDARY.</span></h1>
+
+        <p>
+        Experience cricket like never before.
+        Discover match updates, cricket stories,
+        upcoming fixtures and everything that
+        makes the game legendary.
+        </p>
+
+        <a href="#matches" class="btn">EXPLORE CRICKET</a>
+    </div>
+</section>
+
+<section class="score-section" id="matches">
+    <h2 class="section-title">MATCH <span class="gold">CENTRE</span></h2>
+    <p class="section-subtitle">
+    Your destination for cricket action.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>INTERNATIONAL CRICKET</h3>
+            <div class="teams">
+                <span>IND</span>
+                <span>VS</span>
+                <span>AUS</span>
+            </div>
+            <p>Follow international cricket action and match coverage.</p>
+        </div>
+
+        <div class="card">
+            <h3>T20 CRICKET</h3>
+            <div class="teams">
+                <span>CSK</span>
+                <span>VS</span>
+                <span>MI</span>
+            </div>
+            <p>Explore the excitement of fast-paced T20 cricket.</p>
+        </div>
+
+        <div class="card">
+            <h3>TEST CRICKET</h3>
+            <div class="teams">
+                <span>ENG</span>
+                <span>VS</span>
+                <span>SA</span>
+            </div>
+            <p>Discover the strategy and tradition of Test cricket.</p>
+        </div>
+
+    </div>
+    <p style="color:#777; margin-top:20px; font-size:12px;">
+    Note: These are sample matchups, not live fixtures or scores.
+    </p>
+</section>
+
+<section id="news">
+    <h2 class="section-title">THE LATEST <span class="gold">EDGE</span></h2>
+    <p class="section-subtitle">
+    Explore the world of cricket.
+    </p>
+
+    <div class="cards">
+
+        <div class="card news-card">
+            <div class="number">01</div>
+            <h3>CRICKET NEWS</h3>
+            <p>Discover cricket stories, team updates and major moments.</p>
+        </div>
+
+        <div class="card news-card">
+            <div class="number">02</div>
+            <h3>PLAYER SPOTLIGHT</h3>
+            <p>Explore legendary players and emerging cricket talent.</p>
+        </div>
+
+        <div class="card news-card">
+            <div class="number">03</div>
+            <h3>CRICKET HISTORY</h3>
+            <p>Revisit unforgettable moments that shaped the game.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="tag">WELCOME TO OUR WORLD</div>
+    <h2 class="section-title">THIS IS <span class="gold">OVEREX</span></h2>
+
+    <p>
+    OVEREX is built for people who love cricket.
+    Our vision is to bring the excitement, passion
+    and spirit of the game into one premium digital
+    destination. Every over has a story. Every match
+    creates a memory. This is where cricket lives.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <div class="logo">OVER<span>EX</span></div>
+    <p>THE GAME. THE PASSION. THE LEGACY.</p>
+    <p style="margin-top:15px;">© 2026 OVEREX. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
